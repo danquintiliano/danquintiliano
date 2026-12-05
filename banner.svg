@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Daniel Quintiliano · Fraud and risk analytics · AI-built tools">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0e1a"/><stop offset="1" stop-color="#171c3a"/></linearGradient>
+    <linearGradient id="ac" x1="0" x2="1"><stop offset="0" stop-color="#8b7bff"/><stop offset="1" stop-color="#3fd0c9"/></linearGradient>
+    <radialGradient id="glow1" cx="85%" cy="10%" r="60%"><stop offset="0" stop-color="#8b7bff" stop-opacity=".35"/><stop offset="1" stop-color="#8b7bff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow2" cx="5%" cy="100%" r="55%"><stop offset="0" stop-color="#3fd0c9" stop-opacity=".25"/><stop offset="1" stop-color="#3fd0c9" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".04"/></pattern>
+  </defs>
+  <rect width="1200" height="260" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="22" fill="url(#grid)"/>
+  <rect width="1200" height="260" rx="22" fill="url(#glow1)"/>
+  <rect width="1200" height="260" rx="22" fill="url(#glow2)"/>
+  <g font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif">
+    <text x="70" y="112" font-size="46" font-weight="700" fill="#e8eaf6">Daniel Quintiliano</text>
+    <text x="70" y="156" font-size="22" fill="url(#ac)" font-weight="600">Fraud &amp; risk analytics · AI agent systems · polished web tools</text>
+    <text x="70" y="196" font-size="16" fill="#9aa0c3">I design the product, direct a team of AI agents, and ship privacy-first demos.</text>
+  </g>
+  <g transform="translate(1010 130)">
+    <circle r="70" fill="none" stroke="url(#ac)" stroke-opacity=".35" stroke-width="2"><animate attributeName="r" values="62;74;62" dur="6s" repeatCount="indefinite"/></circle>
+    <circle r="98" fill="none" stroke="#8b7bff" stroke-opacity=".15" stroke-dasharray="4 8"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="40s" repeatCount="indefinite"/></circle>
+    <path d="M0 -44l10.6 22.2 24.3 3.3-17.7 16.8 4.5 24.1L0 10.9l-21.7 11.5 4.5-24.1-17.7-16.8 24.3-3.3z" fill="url(#ac)"><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="3.5s" repeatCount="indefinite"/></path>
+    <g fill="#3fd0c9"><circle cx="0" cy="-98" r="4"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/></circle></g>
+  </g>
+</svg>
