@@ -32,7 +32,27 @@ A shift checklist that builds itself from a 4-week rotation, one-click spreadshe
 
 `HTML` `CSS` `JavaScript` `SVG charts` `GitHub Pages`
 
-> **Next up:** an illustrated tour of how I run a team of AI agents, a shift-handoff dashboard and a baseline-comparison lab.
+### 🤖 AI Agent Systems
+
+**[Quorum · Agent Team Architecture](https://github.com/danquintiliano/agent-team-architecture)**
+
+A visual write-up of how an assistant team is designed and run: six seats, a request route, a hard sign-off gate, a QA loop, and generated sample runs you can play. Diagrams only.
+
+[**▶ Live demo**](https://danquintiliano.github.io/agent-team-architecture/) · [Code and write-up](https://github.com/danquintiliano/agent-team-architecture)
+
+`HTML` `CSS` `JavaScript` `SVG diagrams` `GitHub Pages`
+
+### 🌱 Fun & Creative
+
+**[Paperwing · Flight Playground](https://github.com/danquintiliano/paperwing-flight-playground)**
+
+A paper-plane workshop: tune the folds, throw, watch the path, and save a favorite in a hangar that stays in your browser.
+
+[**▶ Live demo**](https://danquintiliano.github.io/paperwing-flight-playground/) · [Code and write-up](https://github.com/danquintiliano/paperwing-flight-playground)
+
+`HTML` `CSS` `JavaScript` `Canvas` `GitHub Pages`
+
+> **Next up:** a shift-handoff dashboard, a baseline-comparison lab, a rule-performance tracker and a searchable spreadsheet + AI copilot prompt library.
 
 ---
 
