@@ -32,6 +32,22 @@ A shift checklist that builds itself from a 4-week rotation, one-click spreadshe
 
 `HTML` `CSS` `JavaScript` `SVG charts` `GitHub Pages`
 
+**[Meridian · Shift Handoff Dashboard](https://github.com/danquintiliano/shift-handoff-dashboard)**
+
+A handoff board with KPIs against a 7-day baseline, 28-day trends, an area breakdown and a one-click brief plus spreadsheet export. Generated data, dark and light themes.
+
+[**▶ Live demo**](https://danquintiliano.github.io/shift-handoff-dashboard/) · [Code and write-up](https://github.com/danquintiliano/shift-handoff-dashboard)
+
+`HTML` `CSS` `JavaScript` `SVG charts` `GitHub Pages`
+
+**[Baseline Lab · Comparison lab](https://github.com/danquintiliano/baseline-lab)**
+
+A 60-day series with a rolling baseline band, spike flags, and what-if sliders for window, sensitivity and short shocks. Export the annotated series as CSV.
+
+[**▶ Live demo**](https://danquintiliano.github.io/baseline-lab/) · [Code and write-up](https://github.com/danquintiliano/baseline-lab)
+
+`HTML` `CSS` `JavaScript` `SVG charts` `GitHub Pages`
+
 ### 🤖 AI Agent Systems
 
 **[Quorum · Agent Team Architecture](https://github.com/danquintiliano/agent-team-architecture)**
@@ -52,7 +68,7 @@ A paper-plane workshop: tune the folds, throw, watch the path, and save a favori
 
 `HTML` `CSS` `JavaScript` `Canvas` `GitHub Pages`
 
-> **Next up:** a shift-handoff dashboard, a baseline-comparison lab, a rule-performance tracker and a searchable spreadsheet + AI copilot prompt library.
+> **Next up:** a rule-performance tracker and a searchable spreadsheet + AI copilot prompt library.
 
 ---
 
